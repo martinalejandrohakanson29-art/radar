@@ -8,3 +8,5 @@ largo.csv
 tesorerias.json
 *.jpg
 .coolify-token
+.env
+node_modules/

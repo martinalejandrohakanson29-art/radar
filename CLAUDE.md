@@ -12,7 +12,7 @@ No es asesoramiento financiero: decir siempre qué está medido y qué es lectur
 | `largoplazo.mjs` | Panel principal: valuación de ciclo, demanda/macro, altcoins satélite y tarjeta de **retest** (uso táctico de la reserva). |
 | `server.mjs` | Servidor web (Coolify): sirve el reporte con login básico, corre el radar a las 21:10 ART y tiene botón **Actualizar ahora** (POST `/actualizar`, máx. 1 cada 2 min). |
 | `config.json` | Niveles manuales (escenarios A/B, retest), parámetros del swing, macro y eventos. **Lo que cambia con el mercado se edita acá, no en el código.** |
-| `analisis/` | Estudios que respaldan las reglas. Cada script baja sus datos: `valuacion.mjs`, `volumen.mjs`, `alts.mjs`, `estructura.mjs`. |
+| `analisis/` | Estudios que respaldan las reglas. Cada script baja sus datos: `valuacion.mjs`, `volumen.mjs`, `alts.mjs`, `estructura.mjs`. `flujos.mjs`: lectura del día (ballenas de la BD de la terminal, OI, long/short, funding, prima Coinbase, rebote). |
 | `backtest/` | Backtest del sistema swing (ver `backtest/LEEME.md`). |
 | `tradingview/` | Versión Pine del swing para TradingView. |
 
@@ -56,27 +56,52 @@ Coinbase (prima vs Binance).
 ## Contexto de mercado (actualizar cuando cambie)
 
 Al 24/11/2026: BTC ~60k, −52% desde ATH (124,8k, oct-2025), debajo de la media de 200 semanas (~68,3k), MVRV ~1,13,
-Fear & Greed 11. Estructura bajista diaria/semanal (máximos y mínimos decrecientes desde 87,4k). Mínimo del ciclo
-55.130 (21/11), que barrió el piso de junio-2026 (57,8–60k). Rebote rechazado en 64.600 (23/11). ETF −4,5B en 20 días,
-prima Coinbase negativa. Niveles: resistencias 62–63,3k / 64,6–66,1k / **67,5–68,3k** (50% Fibo + media 20d + media
-200 semanas); soportes 57,8–58,8k / **55.130** / 53.200 (precio realizado).
+Fear & Greed 11. Estructura bajista diaria/semanal (máximos y mínimos decrecientes desde 87,4k). Mínimo 55.130 (21/11),
+que barrió el piso de junio-2026 (57,8–60k). Rebote rechazado en 64.600 (23/11).
 
-**Plan del usuario** (montos en su memoria local, no en este repo público): 2/3 BTC, 1/3 alts (ETH 60% / SOL 40% del
-satélite). BTC: ~30% ya comprado, órdenes en 53.200 y 42.600, ~25% de reserva. Reserva: la mitad por la tarjeta de
-retest; el resto con cierre semanal > media 200 semanas, COMPRAR FUERTE, o DCA semanal si pasan 8 semanas.
-ETH: mitad ya, mitad en 1.370. SOL: mitad ya, mitad en 55. Si el usuario dice que usó la reserva o se llenó una orden,
-actualizar `config.json` (retest) y este párrafo.
+**3/12/2026:** caída de 59,6k a **50.855** (−15% en el día) → **nuevo mínimo del ciclo**, perdió 55.130 y la zona del
+retest (invalidada). Precio sobre el precio realizado (~52,5k, MVRV ~1). Radar: BTC ACUMULAR ESCALONADO (valuación 9/9,
+demanda −3); ETH y SOL ACUMULAR DE A POCO. Flujos (`analisis/flujos.mjs`): OI Binance +16% en la caída (apalancamiento sin
+limpiar), retail long/short ~4, top traders bajando longs, ballenas spot con venta neta todo el día, prima Coinbase −0,24%,
+funding apenas negativo. ETF: peor ventana de 20 días de la historia (−6,4B al 27/11), primera entrada el 2/12 (+190M).
+Niveles: resistencias 53,1k (23,6% de la caída) / 54,4k / **55,1–55,5k** (mínimo perdido + 50%) / 57,8–58,8k;
+soportes 50,9k / 49,5k / **47,3k (MVRV 0,9)** / **42k (MVRV 0,8)**.
+
+**Plan del usuario** (autorizó publicar los montos el 3/12/2026). Capital **USD 1.700**, al 3/12 **no había comprado nada**.
+Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).
+
+| | Tramo 1 (cierre 3/12) | Límite 1 | Límite 2 | Reserva |
+|---|---|---|---|---|
+| BTC | 340 | 280 @ 47.300 | 230 @ 42.000 | 280 |
+| ETH | 110 | 120 @ 1.370 | — | 110 |
+| SOL | 75 | 80 @ 55 | — | 75 |
+
+- Tramo 1: si BTC cierra el 3/12 (21:00 ART) > 51.000 con mecha abajo, comprar; si no, límites en BTC 49.500 / ETH 1.450 / SOL 61.
+- Reserva: cierre semanal > media 200 semanas, radar en COMPRAR FUERTE, ratio alt/BTC > media 50d (alts), o DCA semanal si pasan 8 semanas.
+- **Estado de órdenes:** ninguna llenada confirmada (3/12). Cuando el usuario diga que se llenó una orden o usó reserva,
+  actualizar esta tabla y commitear.
 
 ## Deploy
 
 - Online: **https://radar.revolucionmotos.tech** (login básico: usuario `martin`, contraseña en la variable `RADAR_PASS` de Coolify; no escribirla en el repo).
-- Repo público `martinalejandrohakanson29-art/radar` (rama `main`). **Nunca commitear** tokens, contraseñas ni montos.
+- Repo público `martinalejandrohakanson29-art/radar` (rama `main`). **Nunca commitear** tokens, contraseñas ni URLs de base de datos (los montos del plan sí, autorizado).
 - Coolify 4.x en `http://100.117.232.31:8000` (solo por Tailscale). App uuid `pw06nhhtnjqpa490bi2s1aus`, volumen persistente `/data`.
 - Token de API en `.coolify-token` (gitignored, hay que crearlo en cada PC; necesita permiso deploy).
 - No hay auto-deploy por push (el panel está cerrado a internet). Después de `git push`:
   `curl -X POST -H "Authorization: Bearer $(cat .coolify-token)" -H "Content-Type: application/json" http://100.117.232.31:8000/api/v1/deploy -d '{"uuid":"pw06nhhtnjqpa490bi2s1aus"}'`
   y luego POST a `/actualizar` para regenerar el reporte con el código nuevo (el reporte guardado no se rehace solo si tiene < 6 h).
 - Local: `node radar.mjs` (o `correr-radar.cmd`), reporte en `reporte.html`.
+
+## Cada PC (para que el análisis sea el mismo en cualquier máquina)
+
+1. Node 18+ y `git clone https://github.com/martinalejandrohakanson29-art/radar`. Idealmente clonar también la terminal
+   al lado (`../terminal`): de ahí se toman el `.env` y el paquete `pg`.
+2. **Tailscale prendido**: la base de la terminal (ballenas) solo responde por la IP de Tailscale `100.117.232.31:5050`,
+   no por la pública. `flujos.mjs` reintenta solo con la de Tailscale si la URL tiene la pública.
+3. Si no está `../terminal`: crear `.env` en este repo (gitignored) con `RADAR_DB_URL=<url de postgres de la terminal>`
+   y correr `npm i --no-save pg`.
+4. Probar: `node analisis/flujos.mjs` debe mostrar la sección BALLENAS. Sin base, corre igual sin esa parte.
+5. Opcional para desplegar: `.coolify-token` (ver Deploy).
 
 ## Cómo trabajar acá
 

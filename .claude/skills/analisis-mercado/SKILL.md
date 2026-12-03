@@ -13,7 +13,11 @@ Leer primero `CLAUDE.md` (metodología, hallazgos medidos, contexto y plan del u
 ```
 node analisis/estructura.mjs        # velas 1w/1d/4h, pivotes, medias, Fibonacci, rangos mensuales, ETF, prima Coinbase
 node radar.mjs                      # recomendación de largo plazo, tarjeta de retest, alts, swing (consola + reporte.html)
+node analisis/flujos.mjs            # corto plazo: ballenas (BD terminal), OI, long/short, taker, funding, prima Coinbase, rebote
 ```
+`flujos.mjs` va **siempre** que la pregunta sea sobre el momento (caída, rebote, "¿compro hoy?"). Las ballenas salen de la
+base de la terminal por Tailscale (ver CLAUDE.md → Cada PC); si no hay acceso, el script corre igual sin esa parte:
+decirlo en la respuesta y no inventar datos de ballenas.
 Opcional si la pregunta lo pide: `node analisis/valuacion.mjs`, `node analisis/alts.mjs`, `node analisis/volumen.mjs`.
 Si el radar online es la referencia: POST `/actualizar` en https://radar.revolucionmotos.tech (ver CLAUDE.md → Deploy).
 
@@ -33,6 +37,19 @@ Si el radar online es la referencia: POST `/actualizar` en https://radar.revoluc
 - Prima Coinbase (negativa = EE.UU. vende), funding (negativo = combustible para rebote), empresas (tesorerías), stablecoins.
 - Divergencia clave: precio igual o más abajo con menos venta que la primera vez = posible piso; misma venta = continuación.
 
+### Apalancamiento y ballenas (`flujos.mjs`) — reglas de lectura, no medidas con backtest
+- **Open interest vs precio:** cae el precio y **sube** el OI = se abren posiciones en la caída, el apalancamiento no se
+  limpió → no es capitulación, riesgo de otra pierna. Cae el precio y **baja** el OI = liquidación/limpieza (condición de piso).
+  Sube precio con OI bajando = cierre de shorts; sube con OI subiendo = suba empujada por futuros (frágil).
+- **Long/short:** retail (cuentas global) ≥ 3 = muy cargado de longs, combustible para liquidaciones hacia abajo; piso sano
+  suele venir con el ratio bajando hacia 2. Top traders bajando mientras retail sube = el dinero grande del otro lado.
+- **Ballenas:** cuentan las de **spot** (compra real). Compra neta en spot sostenida = acumulación. Compras grandes en
+  **perp** pueden ser cierre de shorts o longs nuevos: no es acumulación.
+- **Taker** < 1 = domina la venta agresiva. **Volumen** horario > 3x el medio = pánico/clímax (no alcanza solo).
+- Piso más probable cuando se juntan: OI bajando con precio quieto, retail hacia 2, ballenas spot comprando, prima Coinbase
+  > −0,05%, funding negativo y cierre diario recuperando el soporte perdido.
+- Explicar estos conceptos en palabras simples: Martín está aprendiendo y pide entender el porqué.
+
 ## 4. Escenarios y operativa
 
 Dar siempre:
@@ -40,7 +57,8 @@ Dar siempre:
   la media de 200 semanas).
 - **Bajista**: qué cierre lo activa y cuáles son los próximos imanes (niveles de las órdenes del plan).
 - **Rango / terreno de nadie**: qué no hacer.
-- Qué hacer con el plan del usuario (CLAUDE.md → Plan): tramos, órdenes límite, reserva, tarjeta de retest. Reglas de
+- Qué hacer con el plan del usuario (CLAUDE.md → Plan, con montos en USD y órdenes en BingX spot): tramos, órdenes
+  límite, reserva, tarjeta de retest. Antes de recomendar, preguntar si se llenó alguna orden. Reglas de
   operativa: solo spot, decidir con el cierre diario (21:00 ART), no comprar a mercado en la vela que perfora, no
   perseguir subas hacia resistencias, sin apalancamiento.
 - Dar una lectura propia ("lo más probable me parece…") marcada como opinión, y los errores a evitar.
@@ -55,4 +73,5 @@ el radar (qué tarjeta/indicador cambia y a qué valor) y, si aplica, ofrecer un
 
 Si cambian niveles clave (nuevo mínimo del ciclo, se usó la reserva, se llenó una orden, cambió la estructura):
 actualizar `config.json` (retest/escenarios) y la sección "Contexto de mercado" / "Plan" de `CLAUDE.md`, commitear y
-desplegar (CLAUDE.md → Deploy). Nunca commitear montos, contraseñas ni tokens (repo público).
+desplegar (CLAUDE.md → Deploy). Los montos del plan sí van en CLAUDE.md (el usuario lo autorizó el 3/12/2026); nunca
+contraseñas, tokens ni URLs de base de datos (repo público).
