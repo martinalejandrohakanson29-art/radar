@@ -1,5 +1,5 @@
 {
-  "_nota": "Niveles al 4/12/2026. Actualizalos cuando cambie el mercado; el código no hace falta tocarlo.",
+  "_nota": "Niveles al 4/12/2026 (noche). Actualizalos cuando cambie el mercado; el código no hace falta tocarlo.",
 
   "swing": {
     "_desc": "Sistema swing validado con backtest (backtest/): compra si cierre > máximo de N días y > media M; vende si cierre < mínimo de X días. Solo spot, long o afuera.",
@@ -11,14 +11,14 @@
   },
 
   "retest": {
-    "_desc": "Uso táctico de la reserva si BTC vuelve a testear el mínimo del ciclo (50,1k, 4/12) y arma piso. Precio (requisito) + al menos 2 de: ETF achicando/girando, prima Coinbase, funding negativo. Se decide con la vela diaria cerrada.",
+    "_desc": "Uso táctico de la reserva si BTC vuelve a testear el mínimo del ciclo (44,8k, 4/12) y arma piso. Precio (requisito) + al menos 2 de: ETF achicando/girando, prima Coinbase, funding negativo. Se decide con la vela diaria cerrada.",
     "activo": true,
-    "titulo": "Retest del mínimo 50,1–52,5k",
-    "techoZona": 52500,
-    "pisoRecupera": 51000,
-    "minimoCiclo": 50100,
+    "titulo": "Retest del mínimo 44,8–47,3k",
+    "techoZona": 47300,
+    "pisoRecupera": 45500,
+    "minimoCiclo": 44800,
     "minimoCicloFecha": "2026-12-04",
-    "invalidacion": 50100,
+    "invalidacion": 44800,
     "diasVentana": 7,
     "etfSalidaChicaMillones": -200,
     "etfReferenciaMillones": -716,
@@ -30,8 +30,8 @@
 
   "escenarioA": {
     "_desc": "SOLO INFORMATIVO: el backtest (backtest/escenarioA.mjs) le da expectativa negativa. Nunca marca OPORTUNIDAD.",
-    "barridaMax": 51000,
-    "recuperacion": 50855,
+    "barridaMax": 45300,
+    "recuperacion": 44800,
     "velasBarrida": 2,
     "mechaMinima": 0.4,
     "volumenMultiplo": 1.5,
@@ -41,8 +41,8 @@
 
   "escenarioB": {
     "_desc": "Confirmación: cierre diario sobre ruptura + retesteo sostenido",
-    "ruptura": 55500,
-    "invalidacion": 50100,
+    "ruptura": 50100,
+    "invalidacion": 44800,
     "diasRuptura": 7,
     "toleranciaRetestPct": 1.5,
     "volumenMultiplo": 1.2,

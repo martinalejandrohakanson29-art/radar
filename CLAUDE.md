@@ -85,6 +85,13 @@ apalancamiento todavía. Si cierra < 50.100 se invalida el retest y el Escenario
 47.300 **no se llenó por 200 USD**. OI 122,7k (+2,1% en la pierna 54,3k→47,5k, casi sin bajar en el mínimo), retail L/S 4,3,
 ballenas spot −2.302 BTC en 24 h / perp −10,9k en 6 h, prima Coinbase −0,30% (la peor de la serie). ETH mín. 1.480 (3/12),
 ~1.535; SOL mín. 60,4, ~62,3. Lectura: sin capitulación, no comprar a mercado; mantener límites.
+**4/12 ~20:15 ART (vela diaria sin cerrar):** derrumbe a **44.800** (19 h, vol 2,6x), BTC ~45,4k, MVRV 0,87 (precio realizado
+~52,2k; MVRV 0,8 ≈ 41,8k), media 200 semanas ~68,8k (0,66x), −64% desde ATH, F&G 6. Pierna 53.638→44.800 (−16,5%), Fibo
+23,6% 46.886 / 38,2% 48.176 / 50% 49.219. ETH mín. 1.351, SOL mín. 53. **Primer lavado parcial:** OI 124,2k → 120,3k (−3%)
+y retail L/S 4,3 → 3,85 en la última hora, pero las ballenas spot vendieron en todas las zonas de 44k a 53k (48 h), sin
+absorción en el mínimo; perp −17k BTC en 6 h. Prima Coinbase −0,23%, ETF 20d −6,2/−6,6B. Radar: BTC ACUMULAR ESCALONADO
+(9/9, demanda −4), ETH ACUMULAR DE A POCO, SOL ACUMULAR; bloqueos "cuchillo cayendo" y Nasdaq −2,4%. Retest 50,1–52,5k y
+Escenario B invalidados → `config.json` rehecho: retest 44,8–47,3k (cierre > 45.500), B ruptura 50.100 / invalidación 44.800.
 
 **Plan del usuario** (autorizó publicar los montos el 3/12/2026). Capital **USD 1.700**.
 Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).
@@ -99,9 +106,12 @@ Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, 
 - Reserva: cierre semanal > media 200 semanas, radar en COMPRAR FUERTE, ratio alt/BTC > media 50d (alts), o DCA semanal si pasan 8 semanas.
 - **Estado de órdenes (4/12/2026):** Tramo 1 ejecutado la noche del 3/12 con límites (informado por el usuario):
   BTC **300 @ 53.000** (≈0,00566 BTC) · ETH **100 @ 1.600** (≈0,0625 ETH) · SOL **82 @ 69** (≈1,188 SOL). Total USD 482.
-  Sobrante del tramo 1: BTC 40, ETH 10 (SOL se pasó 7). **4/12 (tarde):** el usuario cargó el límite BTC 280 @ 47.300
-  en BingX (sin llenar). Resto de límites (BTC 42k, ETH 1.370, SOL 55) sin confirmar.
-  Promedio si se llenan los límites: BTC ~47,5k · ETH ~1.466 · SOL ~61,3.
+  Sobrante del tramo 1: BTC 40, ETH 10 (SOL se pasó 7).
+  **4/12 noche: Límite 1 lleno en los tres** (informado por el usuario): BTC **280 @ 47.300** (≈0,00592) · ETH **120 @ 1.370**
+  (≈0,0876) · SOL **80 @ 55** (≈1,455). Invertido USD 962: BTC ≈0,01158 (prom. ~50,1k, USD 580) · ETH ≈0,1501 (prom. ~1.466,
+  USD 220) · SOL ≈2,643 (prom. ~61,3, USD 162).
+  **Queda USD 738:** BTC límite 2 **230 @ 42.000** (confirmar que esté cargado) + reserva 280 + sobrante 40 · ETH reserva
+  110 + sobrante 10 · SOL reserva 68 (75 − 7).
   Cuando el usuario diga que se llenó una orden o usó reserva, actualizar esta tabla y commitear.
 
 ## Deploy
