@@ -92,6 +92,10 @@ y retail L/S 4,3 → 3,85 en la última hora, pero las ballenas spot vendieron e
 absorción en el mínimo; perp −17k BTC en 6 h. Prima Coinbase −0,23%, ETF 20d −6,2/−6,6B. Radar: BTC ACUMULAR ESCALONADO
 (9/9, demanda −4), ETH ACUMULAR DE A POCO, SOL ACUMULAR; bloqueos "cuchillo cayendo" y Nasdaq −2,4%. Retest 50,1–52,5k y
 Escenario B invalidados → `config.json` rehecho: retest 44,8–47,3k (cierre > 45.500), B ruptura 50.100 / invalidación 44.800.
+**4/12 ~20:15 ART:** mecha a **42.000 justo** (20:05, 5.125 BTC en 5 min) y rebote a ~44,5k. ETH mín. 1.300, SOL mín. 52.
+OI 124,2k → 117,8k (−5%, lavado más grande pero no total), retail L/S 3,83, ballenas spot −2.828 BTC en 6 h y perp −25k
+(venta 217 BTC @ 43.000), prima Coinbase −0,29%. `config.json`: retest 42–44,8k (cierre > 43.000, invalida < 42.000),
+B ruptura 50.100 / invalidación 42.000, A barrida ≤ 42.500 recuperando 42.000. Límite BTC 42.000: tocado justo, **sin confirmar si se llenó**.
 
 **Plan del usuario** (autorizó publicar los montos el 3/12/2026). Capital **USD 1.700**.
 Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).

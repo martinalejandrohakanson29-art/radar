@@ -11,14 +11,14 @@
   },
 
   "retest": {
-    "_desc": "Uso táctico de la reserva si BTC vuelve a testear el mínimo del ciclo (44,8k, 4/12) y arma piso. Precio (requisito) + al menos 2 de: ETF achicando/girando, prima Coinbase, funding negativo. Se decide con la vela diaria cerrada.",
+    "_desc": "Uso táctico de la reserva si BTC vuelve a testear el mínimo del ciclo (42,0k, 4/12) y arma piso. Precio (requisito) + al menos 2 de: ETF achicando/girando, prima Coinbase, funding negativo. Se decide con la vela diaria cerrada.",
     "activo": true,
-    "titulo": "Retest del mínimo 44,8–47,3k",
-    "techoZona": 47300,
-    "pisoRecupera": 45500,
-    "minimoCiclo": 44800,
+    "titulo": "Retest del mínimo 42–44,8k",
+    "techoZona": 44800,
+    "pisoRecupera": 43000,
+    "minimoCiclo": 42000,
     "minimoCicloFecha": "2026-12-04",
-    "invalidacion": 44800,
+    "invalidacion": 42000,
     "diasVentana": 7,
     "etfSalidaChicaMillones": -200,
     "etfReferenciaMillones": -716,
@@ -30,8 +30,8 @@
 
   "escenarioA": {
     "_desc": "SOLO INFORMATIVO: el backtest (backtest/escenarioA.mjs) le da expectativa negativa. Nunca marca OPORTUNIDAD.",
-    "barridaMax": 45300,
-    "recuperacion": 44800,
+    "barridaMax": 42500,
+    "recuperacion": 42000,
     "velasBarrida": 2,
     "mechaMinima": 0.4,
     "volumenMultiplo": 1.5,
@@ -42,7 +42,7 @@
   "escenarioB": {
     "_desc": "Confirmación: cierre diario sobre ruptura + retesteo sostenido",
     "ruptura": 50100,
-    "invalidacion": 44800,
+    "invalidacion": 42000,
     "diasRuptura": 7,
     "toleranciaRetestPct": 1.5,
     "volumenMultiplo": 1.2,
