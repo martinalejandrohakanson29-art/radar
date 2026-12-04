@@ -77,6 +77,10 @@ en perp a 50,4–51k con OI +1,9% y retail L/S ~4 → longs nuevos, no limpieza.
 Coinbase −0,15/−0,19% (empeorando). Funding positivo chico. Valuación 9/9, MVRV 1,00 (precio = precio realizado).
 `config.json` al 4/12: retest = vuelta a 50,1–52,5k con piso y cierre > 51.000 (invalida cierre < 50.100); Escenario B
 ruptura 55.500 / invalidación 50.100; Escenario A barrida ≤ 51.000 recuperando 50.855.
+**4/12 ~16:30 ART:** nuevo mínimo **48.900**, BTC 49,4k (−3,8% en el día), **debajo del precio realizado (~52,6k), MVRV 0,94**,
+−60% desde ATH, Fear & Greed 6. Rebote 4/12 rechazado en 52,7k (50% de la pierna). OI +1,8% en la caída, retail L/S 4,3,
+ballenas spot −1.454 BTC en 24 h y perp −9,7k en 6 h, prima Coinbase −0,16%, funding positivo chico. Sin capitulación de
+apalancamiento todavía. Si cierra < 50.100 se invalida el retest y el Escenario B de `config.json` (rehacer niveles).
 
 **Plan del usuario** (autorizó publicar los montos el 3/12/2026). Capital **USD 1.700**.
 Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).
@@ -91,7 +95,8 @@ Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, 
 - Reserva: cierre semanal > media 200 semanas, radar en COMPRAR FUERTE, ratio alt/BTC > media 50d (alts), o DCA semanal si pasan 8 semanas.
 - **Estado de órdenes (4/12/2026):** Tramo 1 ejecutado la noche del 3/12 con límites (informado por el usuario):
   BTC **300 @ 53.000** (≈0,00566 BTC) · ETH **100 @ 1.600** (≈0,0625 ETH) · SOL **82 @ 69** (≈1,188 SOL). Total USD 482.
-  Sobrante del tramo 1: BTC 40, ETH 10 (SOL se pasó 7). Límites **no cargados** en BingX al 4/12.
+  Sobrante del tramo 1: BTC 40, ETH 10 (SOL se pasó 7). **4/12 (tarde):** el usuario cargó el límite BTC 280 @ 47.300
+  en BingX (sin llenar). Resto de límites (BTC 42k, ETH 1.370, SOL 55) sin confirmar.
   Promedio si se llenan los límites: BTC ~47,5k · ETH ~1.466 · SOL ~61,3.
   Cuando el usuario diga que se llenó una orden o usó reserva, actualizar esta tabla y commitear.
 
