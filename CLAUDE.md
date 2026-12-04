@@ -67,7 +67,13 @@ funding apenas negativo. ETF: peor ventana de 20 días de la historia (−6,4B a
 Niveles: resistencias 53,1k (23,6% de la caída) / 54,4k / **55,1–55,5k** (mínimo perdido + 50%) / 57,8–58,8k;
 soportes 50,9k / 49,5k / **47,3k (MVRV 0,9)** / **42k (MVRV 0,8)**.
 
-**Plan del usuario** (autorizó publicar los montos el 3/12/2026). Capital **USD 1.700**, al 3/12 **no había comprado nada**.
+**4/12/2026:** nuevo mínimo intradía **50.100** (barrió 50.855), rebote a ~52k. Vela semanal −13% con el mayor volumen
+del año. Ballenas spot (Binance, BD terminal): 3/12 venta neta −4.085 BTC (la peor de 30 días) y 4/12 −931; desde el 20/11
+venta neta en todas las zonas de 50k a 58k, sin zona de acumulación. Perp: −28k BTC neto el 3/12; el 4/12 compras grandes
+en perp a 50,4–51k con OI +1,9% y retail L/S ~4 → longs nuevos, no limpieza. ETF 3/12 −716M (20d −6,6B, récord). Prima
+Coinbase −0,15/−0,19% (empeorando). Funding positivo chico. Valuación 9/9, MVRV 1,00 (precio = precio realizado).
+
+**Plan del usuario** (autorizó publicar los montos el 3/12/2026). Capital **USD 1.700**.
 Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).
 
 | | Tramo 1 (cierre 3/12) | Límite 1 | Límite 2 | Reserva |
@@ -78,8 +84,11 @@ Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, 
 
 - Tramo 1: si BTC cierra el 3/12 (21:00 ART) > 51.000 con mecha abajo, comprar; si no, límites en BTC 49.500 / ETH 1.450 / SOL 61.
 - Reserva: cierre semanal > media 200 semanas, radar en COMPRAR FUERTE, ratio alt/BTC > media 50d (alts), o DCA semanal si pasan 8 semanas.
-- **Estado de órdenes:** ninguna llenada confirmada (3/12). Cuando el usuario diga que se llenó una orden o usó reserva,
-  actualizar esta tabla y commitear.
+- **Estado de órdenes (4/12/2026):** Tramo 1 ejecutado la noche del 3/12 con límites (informado por el usuario):
+  BTC **300 @ 53.000** (≈0,00566 BTC) · ETH **100 @ 1.600** (≈0,0625 ETH) · SOL **82 @ 69** (≈1,188 SOL). Total USD 482.
+  Sobrante del tramo 1: BTC 40, ETH 10 (SOL se pasó 7). Sin confirmar si están puestos los Límite 1/2 en BingX.
+  Promedio si se llenan los límites: BTC ~47,5k · ETH ~1.466 · SOL ~61,3.
+  Cuando el usuario diga que se llenó una orden o usó reserva, actualizar esta tabla y commitear.
 
 ## Deploy
 
