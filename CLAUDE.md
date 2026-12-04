@@ -52,6 +52,9 @@ Coinbase (prima vs Binance).
 - **Swing** (`backtest/`): Donchian 30/15 + media 200, cartera 1/3 → Sharpe ~1,28, caída máx. −29% (vs −85% comprar y
   mantener). Sin ventaja: reversión a la media RSI2, trailing ATR, Escenario A genérico (barrida + recuperación, por eso
   quedó informativo), filtro "alts solo si BTC confirma".
+- **Vender en rebote chico para recomprar más abajo** (`analisis/vender-rebote.mjs`, BTC debajo de la media de 200 semanas,
+  8 episodios desde 2014): vender a +5% y recomprar 5% debajo de la compra salió 35% de los días, pero casi todo en 2022;
+  en los otros 6 episodios cerrados ~0% (el precio se fue +30% sin volver). Mantener: 1 año positivo 100%, mediana +121%. No hacerlo.
 
 ## Contexto de mercado (actualizar cuando cambie)
 
@@ -88,7 +91,7 @@ Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, 
 - Reserva: cierre semanal > media 200 semanas, radar en COMPRAR FUERTE, ratio alt/BTC > media 50d (alts), o DCA semanal si pasan 8 semanas.
 - **Estado de órdenes (4/12/2026):** Tramo 1 ejecutado la noche del 3/12 con límites (informado por el usuario):
   BTC **300 @ 53.000** (≈0,00566 BTC) · ETH **100 @ 1.600** (≈0,0625 ETH) · SOL **82 @ 69** (≈1,188 SOL). Total USD 482.
-  Sobrante del tramo 1: BTC 40, ETH 10 (SOL se pasó 7). Sin confirmar si están puestos los Límite 1/2 en BingX.
+  Sobrante del tramo 1: BTC 40, ETH 10 (SOL se pasó 7). Límites **no cargados** en BingX al 4/12.
   Promedio si se llenan los límites: BTC ~47,5k · ETH ~1.466 · SOL ~61,3.
   Cuando el usuario diga que se llenó una orden o usó reserva, actualizar esta tabla y commitear.
 
