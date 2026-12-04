@@ -81,6 +81,10 @@ ruptura 55.500 / invalidación 50.100; Escenario A barrida ≤ 51.000 recuperand
 −60% desde ATH, Fear & Greed 6. Rebote 4/12 rechazado en 52,7k (50% de la pierna). OI +1,8% en la caída, retail L/S 4,3,
 ballenas spot −1.454 BTC en 24 h y perp −9,7k en 6 h, prima Coinbase −0,16%, funding positivo chico. Sin capitulación de
 apalancamiento todavía. Si cierra < 50.100 se invalida el retest y el Escenario B de `config.json` (rehacer niveles).
+**4/12 ~18:00 ART:** nuevo mínimo **47.500** (17 h, volumen 2,7x), BTC ~48,7k, MVRV 0,93, −61% desde ATH. El límite
+47.300 **no se llenó por 200 USD**. OI 122,7k (+2,1% en la pierna 54,3k→47,5k, casi sin bajar en el mínimo), retail L/S 4,3,
+ballenas spot −2.302 BTC en 24 h / perp −10,9k en 6 h, prima Coinbase −0,30% (la peor de la serie). ETH mín. 1.480 (3/12),
+~1.535; SOL mín. 60,4, ~62,3. Lectura: sin capitulación, no comprar a mercado; mantener límites.
 
 **Plan del usuario** (autorizó publicar los montos el 3/12/2026). Capital **USD 1.700**.
 Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).
