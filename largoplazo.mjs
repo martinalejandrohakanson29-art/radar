@@ -235,7 +235,7 @@ export function retest(btc, etfRows, cb, fundBtc, c) {
     const peor = Math.min(...dias.map((r) => r.total));
     const dosEntradas = comp.length >= 2 && comp.slice(-2).every((r) => r.total > 0);
     etfOk = peor > c.etfSalidaChicaMillones || dosEntradas;
-    etfTxt = `Días del retest: ${dias.map((r) => `${r.fecha.slice(0, 6)} ${fmt(r.total, 1)}M`).join(' · ')} · peor día ${fmt(peor, 1)}M vs ${fmt(c.etfReferenciaMillones)}M de la caída (19–20/11)${dosEntradas ? ' · 2 días seguidos de entradas' : ''}`;
+    etfTxt = `Días del retest: ${dias.map((r) => `${r.fecha.slice(0, 6)} ${fmt(r.total, 1)}M`).join(' · ')} · peor día ${fmt(peor, 1)}M vs ${fmt(c.etfReferenciaMillones)}M de la caída (${c.etfReferenciaTexto ?? '19–20/11'})${dosEntradas ? ' · 2 días seguidos de entradas' : ''}`;
   }
   ck(`ETF: salidas chicas (> ${fmt(c.etfSalidaChicaMillones)}M/día) o 2 días de entradas`, etfOk, etfTxt);
 

@@ -72,6 +72,8 @@ del año. Ballenas spot (Binance, BD terminal): 3/12 venta neta −4.085 BTC (la
 venta neta en todas las zonas de 50k a 58k, sin zona de acumulación. Perp: −28k BTC neto el 3/12; el 4/12 compras grandes
 en perp a 50,4–51k con OI +1,9% y retail L/S ~4 → longs nuevos, no limpieza. ETF 3/12 −716M (20d −6,6B, récord). Prima
 Coinbase −0,15/−0,19% (empeorando). Funding positivo chico. Valuación 9/9, MVRV 1,00 (precio = precio realizado).
+`config.json` al 4/12: retest = vuelta a 50,1–52,5k con piso y cierre > 51.000 (invalida cierre < 50.100); Escenario B
+ruptura 55.500 / invalidación 50.100; Escenario A barrida ≤ 51.000 recuperando 50.855.
 
 **Plan del usuario** (autorizó publicar los montos el 3/12/2026). Capital **USD 1.700**.
 Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).

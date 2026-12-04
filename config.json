@@ -1,5 +1,5 @@
 {
-  "_nota": "Niveles al 24/11/2026. Actualizalos cuando cambie el mercado; el código no hace falta tocarlo.",
+  "_nota": "Niveles al 4/12/2026. Actualizalos cuando cambie el mercado; el código no hace falta tocarlo.",
 
   "swing": {
     "_desc": "Sistema swing validado con backtest (backtest/): compra si cierre > máximo de N días y > media M; vende si cierre < mínimo de X días. Solo spot, long o afuera.",
@@ -11,17 +11,18 @@
   },
 
   "retest": {
-    "_desc": "Uso táctico de la reserva si BTC vuelve a la zona del piso de junio. Precio (requisito) + al menos 2 de: ETF achicando/girando, prima Coinbase, funding negativo. Se decide con la vela diaria cerrada.",
+    "_desc": "Uso táctico de la reserva si BTC vuelve a testear el mínimo del ciclo (50,1k, 4/12) y arma piso. Precio (requisito) + al menos 2 de: ETF achicando/girando, prima Coinbase, funding negativo. Se decide con la vela diaria cerrada.",
     "activo": true,
-    "titulo": "Retest 55–58k (piso de junio)",
-    "techoZona": 58000,
-    "pisoRecupera": 57800,
-    "minimoCiclo": 55130,
-    "minimoCicloFecha": "2026-11-21",
-    "invalidacion": 55000,
+    "titulo": "Retest del mínimo 50,1–52,5k",
+    "techoZona": 52500,
+    "pisoRecupera": 51000,
+    "minimoCiclo": 50100,
+    "minimoCicloFecha": "2026-12-04",
+    "invalidacion": 50100,
     "diasVentana": 7,
     "etfSalidaChicaMillones": -200,
-    "etfReferenciaMillones": -625,
+    "etfReferenciaMillones": -716,
+    "etfReferenciaTexto": "3/12",
     "primaCoinbaseMinima": -0.05,
     "confirmacionesMinimas": 2,
     "montoReserva": 150
@@ -29,8 +30,8 @@
 
   "escenarioA": {
     "_desc": "SOLO INFORMATIVO: el backtest (backtest/escenarioA.mjs) le da expectativa negativa. Nunca marca OPORTUNIDAD.",
-    "barridaMax": 57800,
-    "recuperacion": 57800,
+    "barridaMax": 51000,
+    "recuperacion": 50855,
     "velasBarrida": 2,
     "mechaMinima": 0.4,
     "volumenMultiplo": 1.5,
@@ -40,8 +41,8 @@
 
   "escenarioB": {
     "_desc": "Confirmación: cierre diario sobre ruptura + retesteo sostenido",
-    "ruptura": 64600,
-    "invalidacion": 57800,
+    "ruptura": 55500,
+    "invalidacion": 50100,
     "diasRuptura": 7,
     "toleranciaRetestPct": 1.5,
     "volumenMultiplo": 1.2,
