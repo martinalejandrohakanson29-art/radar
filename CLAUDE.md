@@ -95,7 +95,8 @@ Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, 
 ## Cada PC (para que el análisis sea el mismo en cualquier máquina)
 
 1. Node 18+ y `git clone https://github.com/martinalejandrohakanson29-art/radar`. Idealmente clonar también la terminal
-   al lado (`../terminal`): de ahí se toman el `.env` y el paquete `pg`.
+   al lado (`../terminal` o `../trading`): de ahí se toman el `.env` y el paquete `pg`. Si el `.env` apunta a
+   `localhost:5433` (túnel no levantado), `flujos.mjs` prueba solo con Tailscale `:5050` y sin SSL.
 2. **Tailscale prendido**: la base de la terminal (ballenas) solo responde por la IP de Tailscale `100.117.232.31:5050`,
    no por la pública. `flujos.mjs` reintenta solo con la de Tailscale si la URL tiene la pública.
 3. Si no está `../terminal`: crear `.env` en este repo (gitignored) con `RADAR_DB_URL=<url de postgres de la terminal>`

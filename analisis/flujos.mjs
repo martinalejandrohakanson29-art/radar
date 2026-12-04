@@ -15,7 +15,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const TERMINAL = path.resolve(RAIZ, '..', 'terminal');
+const TERMINAL = ['terminal', 'trading'].map((d) => path.resolve(RAIZ, '..', d)).find((d) => existsSync(path.join(d, '.env'))) || path.resolve(RAIZ, '..', 'terminal');
 const IP_PUBLICA = '187.77.224.120', IP_TAILSCALE = '100.117.232.31';
 const iH = process.argv.indexOf('--horas');
 const HORAS = iH > 0 ? Math.min(Math.max(+process.argv[iH + 1] || 24, 6), 72) : 24;
@@ -110,11 +110,19 @@ async function cargarPg() {
   return null;
 }
 async function conectar(pg, url) {
-  const ssl = url.includes('sslmode=disable') ? false : { rejectUnauthorized: false };
-  for (const u of url.includes(IP_PUBLICA) ? [url, url.replace(IP_PUBLICA, IP_TAILSCALE)] : [url]) {
-    const pool = new pg.Pool({ connectionString: u, ssl, connectionTimeoutMillis: 8000, max: 2 });
-    try { await pool.query('SELECT 1'); return pool; } catch (e) { await pool.end().catch(() => {}); if (u === url && url.includes(IP_PUBLICA)) continue; throw e; }
+  // La base responde solo por Tailscale (100.117.232.31:5050) y sin SSL. Si la URL apunta a la IP pública o a un
+  // túnel local (localhost:5433) que no está levantado, se prueba también por Tailscale.
+  const urls = [url];
+  if (url.includes(IP_PUBLICA)) urls.push(url.replace(IP_PUBLICA, IP_TAILSCALE));
+  if (/@(localhost|127\.0\.0\.1):5433/.test(url)) urls.push(url.replace(/@(localhost|127\.0\.0\.1):5433/, `@${IP_TAILSCALE}:5050`));
+  let ultimo;
+  for (const u of urls) {
+    for (const ssl of u.includes('sslmode=disable') ? [false] : [{ rejectUnauthorized: false }, false]) {
+      const pool = new pg.Pool({ connectionString: u.replace(/[?&]sslmode=[^&]*/, ''), ssl, connectionTimeoutMillis: 8000, max: 2 });
+      try { await pool.query('SELECT 1'); return pool; } catch (e) { ultimo = e; await pool.end().catch(() => {}); }
+    }
   }
+  throw ultimo;
 }
 
 const url = urlBase(), pg = url && await cargarPg();
