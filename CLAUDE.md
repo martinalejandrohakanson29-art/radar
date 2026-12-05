@@ -100,6 +100,13 @@ B ruptura 50.100 / invalidación 42.000, A barrida ≤ 42.500 recuperando 42.000
 23:25 ART: BTC ~44,0k (mín. 5/12 43.060), MVRV 0,84, F&G 9. **Lavado de apalancamiento:** OI 124,2k → 115,1k (−7%),
 retail L/S 4,3 → 3,06; prima Coinbase −0,29% → −0,16%; ballenas spot −5.042 BTC en 24 h, último bloque 2 h +46 (primer
 no negativo desde la caída). Funding positivo chico, ETF 4/12 parcial −7M. Retest 42–44,8k: precio en zona, 0–1 de 3 confirmaciones.
+**5/12 ~15:00 ART (vela sin cerrar):** nuevo mínimo del ciclo **40.833** (10 h; perforó 42.000 y MVRV 0,8 ≈ 41,7k un rato),
+rebote a ~44,3k (+8,6%, recuperó 39% de la pierna 49.726→40.833; Fibo 38,2% 44.230 / 50% 45.279 / 61,8% 46.329). Vela
+diaria con mecha abajo larga. MVRV 0,85, 0,65x media 200 semanas. ETH mín. 1.243 (~1.348), SOL mín. 53 (~56,9, no perdió 52).
+OI 113,9k (00h) → 120,1k: **se volvió a cargar** en el rebote; retail L/S 2,99 (bajando desde 4,3), top 2,06. Ballenas spot
+−6.122 BTC en 24 h (venta fuerte 07–11 h en la mecha, −1.988), últimas 6 h −186 (casi neutro, sin compra); perp +1.145 en 6 h.
+ETF 4/12 −536M (20d −6,7B, récord). Prima Coinbase −0,14%, funding positivo chico. Retest: si cierra > 43.000 es barrida
+recuperada (parte de precio OK) pero 0 de 3 confirmaciones → no usar reserva. El usuario **no compró en 42.000**.
 
 **Plan del usuario** (autorizó publicar los montos el 3/12/2026). Capital **USD 1.700**.
 Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).
