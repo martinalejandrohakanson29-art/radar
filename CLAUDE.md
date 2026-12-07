@@ -118,26 +118,20 @@ ETH ~1.460 (mín. 1.243), SOL ~61,4 (mín. 52). Radar: BTC ACUMULAR ESCALONADO (
 ACUMULAR; retest ATENTO (precio OK, 0 de 3: prima y funding 3d todavía no alcanzan, ETF sin días). FOMC 9/12.
 `config.json`: mínimo del ciclo e invalidación del retest y Escenario B → 40.833.
 
-**Plan del usuario** (autorizó publicar los montos el 3/12/2026). Capital **USD 1.700**.
-Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).
+**Plan del usuario** (autorizó publicar los montos el 3/12/2026). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).
+Plan original: capital USD 1.700, 2/3 BTC y 1/3 alts. **Corregido por el usuario el 7/12/2026:** compró solo 2 escalones
+(USD 827) y le queda liquidez de **ARS 270.000** (≈ USDT 152 al dólar cripto 1.774 del 7/12). Capital total ≈ USD 980.
 
-| | Tramo 1 (cierre 3/12) | Límite 1 | Límite 2 | Reserva |
-|---|---|---|---|---|
-| BTC | 340 | 280 @ 47.300 | 230 @ 42.000 | 280 |
-| ETH | 110 | 120 @ 1.370 | — | 110 |
-| SOL | 75 | 80 @ 55 | — | 75 |
+| | Escalón 1 | Escalón 2 | Total | Cantidad | Promedio |
+|---|---|---|---|---|---|
+| BTC | 300 @ 53.000 | 200 @ 47.310 | USD 500 | ≈0,009888 BTC | ~50.570 |
+| ETH | 100 @ 1.600 | 80 @ 1.371 | USD 180 | ≈0,12085 ETH | ~1.489 |
+| SOL | 82 @ 69 | 65 @ 55,5 | USD 147 | ≈2,3596 SOL | ~62,3 |
 
-- Tramo 1: si BTC cierra el 3/12 (21:00 ART) > 51.000 con mecha abajo, comprar; si no, límites en BTC 49.500 / ETH 1.450 / SOL 61.
-- Reserva: cierre semanal > media 200 semanas, radar en COMPRAR FUERTE, ratio alt/BTC > media 50d (alts), o DCA semanal si pasan 8 semanas.
-- **Estado de órdenes (4/12/2026):** Tramo 1 ejecutado la noche del 3/12 con límites (informado por el usuario):
-  BTC **300 @ 53.000** (≈0,00566 BTC) · ETH **100 @ 1.600** (≈0,0625 ETH) · SOL **82 @ 69** (≈1,188 SOL). Total USD 482.
-  Sobrante del tramo 1: BTC 40, ETH 10 (SOL se pasó 7).
-  **4/12 noche: Límite 1 lleno en los tres** (informado por el usuario): BTC **280 @ 47.300** (≈0,00592) · ETH **120 @ 1.370**
-  (≈0,0876) · SOL **80 @ 55** (≈1,455). Invertido USD 962: BTC ≈0,01158 (prom. ~50,1k, USD 580) · ETH ≈0,1501 (prom. ~1.466,
-  USD 220) · SOL ≈2,643 (prom. ~61,3, USD 162).
-  **Queda USD 738:** BTC límite 2 **230 @ 42.000** (confirmar que esté cargado) + reserva 280 + sobrante 40 · ETH reserva
-  110 + sobrante 10 · SOL reserva 68 (75 − 7).
-  Cuando el usuario diga que se llenó una orden o usó reserva, actualizar esta tabla y commitear.
+- Alts = USD 327 de ~980 → ya en el máximo de 1/3: **la liquidez restante va a BTC** (no sumar alts salvo que el usuario lo decida).
+- Propuesta 7/12 (sin confirmar que esté cargada): pasar ARS a USDT y dejar límites BTC ~75 @ 44.000 y ~75 @ 41.500 (MVRV 0,8).
+  Si se llenan las dos: ≈0,0134 BTC, promedio ~48,5k.
+- Cuando el usuario diga que se llenó una orden o cambió la liquidez, actualizar esta tabla y commitear.
 
 ## Deploy
 
