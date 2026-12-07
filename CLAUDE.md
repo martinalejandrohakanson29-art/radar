@@ -107,6 +107,16 @@ OI 113,9k (00h) → 120,1k: **se volvió a cargar** en el rebote; retail L/S 2,9
 −6.122 BTC en 24 h (venta fuerte 07–11 h en la mecha, −1.988), últimas 6 h −186 (casi neutro, sin compra); perp +1.145 en 6 h.
 ETF 4/12 −536M (20d −6,7B, récord). Prima Coinbase −0,14%, funding positivo chico. Retest: si cierra > 43.000 es barrida
 recuperada (parte de precio OK) pero 0 de 3 confirmaciones → no usar reserva. El usuario **no compró en 42.000**.
+**Cierres:** 5/12 C 43.079 (barrida de 42.000 recuperada) · 6/12 C 46.429 (+7,8%). Semana 30/11 C 46.429 (−23%, vol 24,7B, récord).
+**7/12 ~10:20 ART:** rebote a **48.767** (máx. de la pierna 40.833→48.767; Fibo 38,2% 45.736 / 50% 44.800 / 61,8% 43.864),
+BTC ~46,6k, MVRV 0,90 (precio realizado ~51,7k; MVRV 0,8 ≈ 41,4k), 0,68x media 200 semanas, F&G 6. Rechazado debajo de 50.100
+(mínimo perdido) y de 51.232 (23,6% de la pierna 84,9k→40,8k). **Primer giro de flujos:** retail L/S 4,3 → **1,74**, top 1,62;
+OI ~112k (−10% desde 124,2k) y quieto en el rebote; funding **negativo** (−0,009% / próximo −0,005%); prima Coinbase −0,29% →
+**−0,07/−0,08%**; ballenas spot **+486 BTC en 24 h** (primer neto positivo desde la caída; compra 03–07 h a 48k, venta −322 en
+la bajada 07–11 h); perp: compras grandes a 47–48k sin subir OI (cierre de shorts). ETF 20d −6,7B (récord), 7/12 sin dato.
+ETH ~1.460 (mín. 1.243), SOL ~61,4 (mín. 52). Radar: BTC ACUMULAR ESCALONADO (9/9, demanda −3), ETH ACUMULAR DE A POCO, SOL
+ACUMULAR; retest ATENTO (precio OK, 0 de 3: prima y funding 3d todavía no alcanzan, ETF sin días). FOMC 9/12.
+`config.json`: mínimo del ciclo e invalidación del retest y Escenario B → 40.833.
 
 **Plan del usuario** (autorizó publicar los montos el 3/12/2026). Capital **USD 1.700**.
 Reparto 2/3 BTC (~1.130), 1/3 alts (ETH 340 / SOL 230). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).
