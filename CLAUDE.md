@@ -117,6 +117,16 @@ la bajada 07–11 h); perp: compras grandes a 47–48k sin subir OI (cierre de s
 ETH ~1.460 (mín. 1.243), SOL ~61,4 (mín. 52). Radar: BTC ACUMULAR ESCALONADO (9/9, demanda −3), ETH ACUMULAR DE A POCO, SOL
 ACUMULAR; retest ATENTO (precio OK, 0 de 3: prima y funding 3d todavía no alcanzan, ETF sin días). FOMC 9/12.
 `config.json`: mínimo del ciclo e invalidación del retest y Escenario B → 40.833.
+**9/12 ~10:45 ART (día de FOMC):** BTC **49.680** (máx. 49.900), primera secuencia de mínimos diarios crecientes desde la caída
+(40.833 → 42.939 → 45.868 → 46.191 → 46.831) y rompió el máximo del rebote 48.767. Cierres 7/12 47.428 · 8/12 47.328.
+Pierna 40.833→49.900: Fibo 38,2% 46.436 / 50% 45.367 / 61,8% 44.297. Resistencias 50.100 (mínimo perdido, ruptura del
+Escenario B) / ~51,2k (precio realizado, MVRV 0,97, y 23,6% de la pierna grande 51.232) / 53,6k / 55,1–55,5k; media 20d 56,2k.
+Flujos: OI ~111k **quieto** con +4,3% (suba sin apalancamiento nuevo), retail L/S **1,61** (desde 4,3), top 1,56, funding ~0,
+prima Coinbase −0,02% ahora (prom. 3d −0,079%), ballenas spot **+613 BTC en 24 h / +261 en 6 h** (segunda vez seguida neto
+positivo), perp +3,6k en 6 h sin subir OI (cierre de shorts). ETF 7/12 +214M y 8/12 +418M (2 días de entradas; 20d −5,4B
+desde −6,7B). ETH ~1.478, SOL ~62,3. Radar: BTC ACUMULAR ESCALONADO (9/9, demanda −2), ETH y SOL ACUMULAR; **retest USAR
+RESERVA** (piso 42.939 el 6/12, cierre > 43.000, ETF y funding OK; prima 3d no), pero el precio ya está 5k arriba de la zona.
+Límites propuestos 44.000 / 41.500: no pudieron llenarse (mínimo desde el 7/12: 45.868).
 
 **Plan del usuario** (autorizó publicar los montos el 3/12/2026). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).
 Plan original: capital USD 1.700, 2/3 BTC y 1/3 alts. **Corregido por el usuario el 7/12/2026:** compró solo 2 escalones
