@@ -127,6 +127,16 @@ positivo), perp +3,6k en 6 h sin subir OI (cierre de shorts). ETF 7/12 +214M y 8
 desde −6,7B). ETH ~1.478, SOL ~62,3. Radar: BTC ACUMULAR ESCALONADO (9/9, demanda −2), ETH y SOL ACUMULAR; **retest USAR
 RESERVA** (piso 42.939 el 6/12, cierre > 43.000, ETF y funding OK; prima 3d no), pero el precio ya está 5k arriba de la zona.
 Límites propuestos 44.000 / 41.500: no pudieron llenarse (mínimo desde el 7/12: 45.868).
+**16/12 ~14:50 ART (vela sin cerrar):** el rebote murió en **51.100** (9/12, mecha arriba; cerró 50.433 y al día siguiente
+46.920 = rechazo en precio realizado / 23,6% de la pierna grande). Después: perdió el mínimo creciente 45.649 (11/12) y bajó a
+**42.547** (16/12 13 h), BTC ~43,0k. Pierna 40.833→51.100: 61,8% 44.755 / 78,6% 43.030 → retest del mínimo del ciclo en curso.
+Cierres 14/12 45.740 · 15/12 44.306. Medias diarias 20 51,5k / 50 63,0k / 200 69,5k. MVRV 0,85 (precio realizado ~50,6k;
+MVRV 0,8 ≈ 40,5k), 0,62x media 200 semanas (~69,4k), −65,5% desde ATH, F&G 6. **Flujos se dieron vuelta otra vez:** OI 108,4k →
+116,3k (+7,3% en la caída: longs nuevos), retail L/S 2,37 → 3,11, top 2,24, funding positivo chico, prima Coinbase **−0,155%**
+(15/12, la peor desde el 4/12), ballenas spot −1.334 BTC en 24 h / −832 en 6 h (venta en 6 de 6 bloques). ETF: 3 días de entradas
+(7–9/12, +809M) y luego 10/12 −41 · 11/12 −197 · 14/12 −289 · 15/12 −251 (20d −5,0B). Radar: BTC ACUMULAR ESCALONADO (9/9,
+demanda −2), ETH ACUMULAR DE A POCO, SOL ACUMULAR; retest ATENTO (precio OK si cierra > 43.000; 0 de 3 confirmaciones).
+El límite propuesto de 44.000 tocó precio el 15 y 16/12 (si estaba cargado, se llenó: confirmar con el usuario).
 
 **Plan del usuario** (autorizó publicar los montos el 3/12/2026). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).
 Plan original: capital USD 1.700, 2/3 BTC y 1/3 alts. **Corregido por el usuario el 7/12/2026:** compró solo 2 escalones
