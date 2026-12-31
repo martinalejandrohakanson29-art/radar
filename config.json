@@ -1,5 +1,5 @@
 {
-  "_nota": "Niveles al 7/12/2026. Actualizalos cuando cambie el mercado; el código no hace falta tocarlo.",
+  "_nota": "Niveles al 30/12/2026. Actualizalos cuando cambie el mercado; el código no hace falta tocarlo.",
 
   "swing": {
     "_desc": "Sistema swing validado con backtest (backtest/): compra si cierre > máximo de N días y > media M; vende si cierre < mínimo de X días. Solo spot, long o afuera.",
@@ -41,7 +41,7 @@
 
   "escenarioB": {
     "_desc": "Confirmación: cierre diario sobre ruptura + retesteo sostenido",
-    "ruptura": 50100,
+    "ruptura": 51100,
     "invalidacion": 40833,
     "diasRuptura": 7,
     "toleranciaRetestPct": 1.5,
@@ -86,7 +86,7 @@
   },
 
   "eventos": [
-    { "fecha": "2026-12-09", "nombre": "FOMC (decisión de tasas Fed) — verificar fecha" }
+    { "fecha": "2027-01-27", "nombre": "FOMC (decisión de tasas Fed)" }
   ],
 
   "abrirNavegadorSiHaySenal": true

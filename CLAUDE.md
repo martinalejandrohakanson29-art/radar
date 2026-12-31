@@ -55,6 +55,9 @@ Coinbase (prima vs Binance).
 - **Vender en rebote chico para recomprar más abajo** (`analisis/vender-rebote.mjs`, BTC debajo de la media de 200 semanas,
   8 episodios desde 2014): vender a +5% y recomprar 5% debajo de la compra salió 35% de los días, pero casi todo en 2022;
   en los otros 6 episodios cerrados ~0% (el precio se fue +30% sin volver). Mantener: 1 año positivo 100%, mediana +121%. No hacerlo.
+- **Recuperar el precio realizado** (`analisis/recupera-realizado.mjs`, MVRV vuelve a > 1 tras estar debajo): desde 2014, 10 episodios
+  cerrados (4 mercados bajistas): 5 de 10 hicieron después un mínimo nuevo y 6 de 10 cayeron ≥ 25% en los 180 días siguientes, pero
+  9 de 10 estaban arriba a 1 año. Rebote de +25% desde el mínimo: 7 de 11 perforaron el mínimo. No confirma piso ni justifica vender.
 
 ## Contexto de mercado (actualizar cuando cambie)
 
@@ -137,6 +140,17 @@ MVRV 0,8 ≈ 40,5k), 0,62x media 200 semanas (~69,4k), −65,5% desde ATH, F&G 6
 (7–9/12, +809M) y luego 10/12 −41 · 11/12 −197 · 14/12 −289 · 15/12 −251 (20d −5,0B). Radar: BTC ACUMULAR ESCALONADO (9/9,
 demanda −2), ETH ACUMULAR DE A POCO, SOL ACUMULAR; retest ATENTO (precio OK si cierra > 43.000; 0 de 3 confirmaciones).
 El límite propuesto de 44.000 tocó precio el 15 y 16/12 (si estaba cargado, se llenó: confirmar con el usuario).
+**30/12 ~22:15 ART (vela del 31 sin cerrar):** BTC **51.500** (máx. 51.692), +26% desde 40.833. Mínimos crecientes 40.833 (5/12) → 42.507
+(16/12) → 44.468 (21/12) → 47.676 (28/12). Probando el techo **51.100** (rechazo del 9/12); cierre 30/12 50.000. Todavía sin
+cierre diario arriba. Medias 20 47,5k / 50 53,6k / 200 68,1k; RSI 72. MVRV ~1,04 (precio realizado ~49,3k), 0,75x media 200
+semanas (~68,6k), F&G 19. Resistencias 53,6k (media 50) / 55,1–55,5k / 56,3k (38,2%); soportes 50k / 47,7k / 44,5k / 42,5k.
+ETF: 5 días +442M (24/12 +282, 28/12 +148), 20d ~−1,2/−1,6B (desde −6,7B). Ballenas spot: 14–23/12 −4.026 BTC, 24–30/12
+**+2.666**; el 30/12 +1.303 (casi todo en 4 h de la suba) y perp +11.879 (igual que el 9/12: spot +1.008, perp +11.992, y al día
+siguiente −7%). OI 117,0k → 120,6k en la suba, retail L/S 1,94 → 1,37, funding 0,01%, prima Coinbase −0,09% (EE.UU. no acompaña).
+Macro: minutas FOMC 30/12 duras, mercado descuenta suba de tasas el 27/1/2027; Nasdaq −2,5% vs media 200d. Radar: BTC y ETH
+ACUMULAR (BTC 8/9, demanda −1), SOL ACUMULAR DE A POCO. Posición: BTC +1,8%, ETH +10,7%, SOL −0,9%, total +3,3% (USD 854 sobre 827).
+Lectura: no vender (ver hallazgos); no comprar a mercado contra 51,1–53,6k. Escenario B: ruptura pasa de 50.100 a 51.100.
+Sin confirmar con el usuario si los límites 44.000 / 41.500 estaban cargados (el de 44.000 se habría llenado el 15/12).
 
 **Plan del usuario** (autorizó publicar los montos el 3/12/2026). Opera en **BingX, Spot, órdenes Limit** (pares X/USDT).
 Plan original: capital USD 1.700, 2/3 BTC y 1/3 alts. **Corregido por el usuario el 7/12/2026:** compró solo 2 escalones
